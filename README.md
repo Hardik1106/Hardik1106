@@ -9,17 +9,6 @@ I work on **formal methods, software testing and verification**:
 
 🌐 [Website](https://hardik1106.github.io/hardikchadha.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/hardik-chadha-876338266/) · ✉️ [hardik.chadha@research.iiit.ac.in](mailto:hardik.chadha@research.iiit.ac.in)
 
-### Projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [Distributed File System](https://github.com/Hardik1106/Distributed-File-System) | Naming server routing clients to replicated storage servers over TCP | C, sockets, pthreads |
-| [Shell](https://github.com/Hardik1106/Shell) | A Unix-style shell from scratch, with custom commands and job control | C |
-| [Buy-Sell](https://github.com/Hardik1106/Buy-Sell) | Campus marketplace with OTP-verified delivery and a Gemini chatbot | MongoDB, Express, React, Node.js |
-| [Gas Analyzer](https://github.com/Hardik1106/ESW-Project) | Long-range gas-leak monitor with LoRa radio and WhatsApp alerts | ESP32, LoRa, Node.js |
-| [Delhi NCR Climate Vulnerability](https://github.com/Hardik1106/EVST_Project) | Climate Vulnerability Index for Delhi NCR from climate and socio-economic data | Python |
-| [Chain-of-Thought Faithfulness](https://github.com/Hardik1106/INLP_Project) | Testing whether chain-of-thought features are causally needed, using sparse autoencoders | Python, PyTorch |
-
 ### Toolbox
 
 - **Formal methods:** Lean · Dafny · Z3 · SyGuS · Boogie · Hoare logic
